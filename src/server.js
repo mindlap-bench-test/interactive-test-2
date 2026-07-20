@@ -1,6 +1,7 @@
 const express = require("express");
 const featuresRouter = require("./routes/features.js");
 const adminRouter = require("./routes/admin.js");
+const billingRouter = require("./routes/billing.js");
 
 const app = express();
 
@@ -18,6 +19,7 @@ app.use((err, req, res, next) => {
 
 app.use(featuresRouter);
 app.use(adminRouter);
+app.use(billingRouter);
 
 if (require.main === module) {
   const port = process.env.PORT || 3000;
