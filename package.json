@@ -1,11 +1,13 @@
 {
   "name": "interactive-test-2",
   "private": true,
-  "main": "src/db/index.js",
+  "main": "src/server.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "start": "node src/server.js"
   },
   "dependencies": {
-    "better-sqlite3": "^11.x"
+    "better-sqlite3": "^11.x",
+    "express": "^4.x"
   }
 }
